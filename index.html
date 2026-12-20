@@ -6,89 +6,87 @@
   <title>Benjamin Belrhomari</title>
 
   <style>
+    @import url("https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&display=swap");
+  
     body {
-      margin: 5rem 10rem;
-      max-width: 45em;
-      line-height: 1.75;
-      font-size: 16px;
-      background-color: #fcfcfc;
-      color: #111111;
-      font-family: monospace;
-    }
-
+      margin: 5rem auto;
+      max-width: 20em;
+      line-height: 1.5;
+      font-size: 20px;
+      background-color: #fefdfc;
+      color: #2b2622;      
+      font-family: "IM Fell English", serif;
+      }
+    body { hyphens: auto; text-align: justify; font-kerning: normal; }
+    summary, li { text-align: left; }
+        
     a {
-      color: #286c44;
+      color: #a3241b;
       text-decoration: none;
-    }
-
-    a::after {
-      content: "⟡";
-      color: #286c44;
-      font-size: 10px;
-      vertical-align: super;
-    }
+      }
+      
+    b { font-family: "IM Fell English SC", serif; font-weight: normal; font-size: 1.3em; letter-spacing: .03em; }
 
     details {
       display: inline;
-    }
+      }
 
     details summary {
       display: inline;
       cursor: pointer;
-      list-style: none;
-    }
+      }
 
     details summary::-webkit-details-marker {
       display: none;
-    }
+      }
 
     details summary::marker {
       display: none;
-    }
+      }
 
     details summary::after {
       content: "[+]";
       margin-left: 0.5em;
-    }
+      }
 
-    details ul {
-      display: block;
-      margin-top: 1em;
-    }
 
     ul {
       list-style: none;
       padding-left: 1em;
-    }
+      }
 
     li {
       margin-bottom: 0.3em;
-    }
-
+      }
+      
     li::before {
       content: "› ";
       margin-left: -1em;
-    }
-
-    @media (max-width:  em) {
-      body {
-        margin: 2rem;
       }
+    
+    .gallery {
+      display: grid; grid-template-columns: 1fr 1fr; gap: .4em;
+      grid-auto-flow: dense;
+      width: min(40em, 100vw - 2rem);
+      margin: 1em 0 0 50%;
+      transform: translateX(-50%);
     }
-  </style>
+    
+    .gallery img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 20px; }
+    .gallery .wide  { grid-column: span 2; }
+    .gallery .tall  { grid-row: span 2; }
+    .gallery .right { grid-column: 2; }
+    </style>
 </head>
 
 <body>
   <p>
-    <b>Benjamin Belrhomari</b>&nbsp;
-    <small>
-      <a href="https://github.com/benbel/">github</a>
-    </small>
-    &nbsp;
-    <small>
-      <a href="mailto:b@belrhomari.fr">contact</a>
-    </small>
+    <b>Benjamin Belrhomari</b>
+    · <a href="https://github.com/benbel/">github</a>
+    · <a href="mailto:b@belrhomari.fr">contact</a>
   </p>
+
+  <p style="text-align: center">⟡</p>    
 
   <p>    <details>
 <summary>
@@ -163,9 +161,7 @@
   <p>
     <details>
       <summary>
-      J'enseigne la programmation et l'analyse de données à l'
-    <a href="https://www.parisschoolofeconomics.eu/">
-      École d'économie de Paris</a>.</summary>
+      J'enseigne la programmation et l'analyse de données à l'<a href="https://www.parisschoolofeconomics.eu/">École d'économie de Paris</a>.</summary>
       <ul>
         <li>
           <a href="/cours/geographic_data_manipulation.html">
@@ -187,11 +183,27 @@
   </p>
 
   <p>
-    Auparavant, j'étais économiste à l'<a href="https://www.ipp.eu/">
-      Institut des politiques publiques</a>,
+    Auparavant, j'étais économiste à l'<a href="https://www.ipp.eu/">Institut des politiques publiques</a>,
     puis au
     <a href="https://drees.solidarites-sante.gouv.fr/">ministère des solidarités</a>,
     où j'évaluais les effets redistributifs des politiques fiscales et sociales.
   </p>
-</body>
+  
+  <p style="text-align: center">⟡</p>    
+
+  <p>
+    En ce moment, j'utilise le modèle numérique de terrain LiDAR HD et les données de couverture du sol CosIA de l'IGN pour produire des scènes de montagne.
+  </p>
+
+  <div class="gallery">
+    <a class="wide" href="pictures/full/d.webp"><img src="pictures/thumbs/d.webp" width="1200" height="851" loading="lazy" alt=""></a>
+    <a class="tall" href="pictures/full/c.webp"><img src="pictures/thumbs/c.webp" width="851" height="1200" loading="lazy" alt=""></a>
+    <a href="pictures/full/b.webp"><img src="pictures/thumbs/b.webp" width="1200" height="851" loading="lazy" alt=""></a>
+    <a href="pictures/full/a.webp"><img src="pictures/thumbs/a.webp" width="1200" height="851" loading="lazy" alt=""></a>
+    <a class="tall right" href="pictures/full/h.webp"><img src="pictures/thumbs/h.webp" width="851" height="1200" loading="lazy" alt=""></a>
+    <a href="pictures/full/e.webp"><img src="pictures/thumbs/e.webp" width="1200" height="851" loading="lazy" alt=""></a>
+    <a href="pictures/full/f.webp"><img src="pictures/thumbs/f.webp" width="1200" height="851" loading="lazy" alt=""></a>
+    <a class="wide" href="pictures/full/g.webp"><img src="pictures/thumbs/g.webp" width="1200" height="851" loading="lazy" alt=""></a>
+  </div>
+ </body>
 </html>
